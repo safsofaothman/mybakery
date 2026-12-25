@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Golden Crust Bakery</title>
+
+    <style>
+        /* GENERAL STYLING */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #f5eee4;
+            color: #38271f;
+            line-height: 1.7;
+        }
+
+        /* NAVIGATION */
+        header {
+            background-color: #fffaf2;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #482b20;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #38271f;
+            margin-left: 22px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #a36345;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 390px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 70px 20px;
+            background:
+                linear-gradient(rgba(44, 28, 19, 0.48),
+                rgba(44, 28, 19, 0.48)),
+                url("https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL3Jhd3BpeGVsX29mZmljZV81OF9waG90b19vZl9iYWtlcnlfc2hvcF9uYXR1cmFsaXN0aWNfYWVzdGhldGljX2UxODI2NGU4LTYyODItNDg5OC1hODczLTg0ZGM0NTBjYjM2OF8xLmpwZw.jpg") center/cover no-repeat;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 17px;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            max-width: 1100px;
+            margin: 70px auto;
+            padding: 0 25px;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .about img {
+            width: 48%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            font-size: 34px;
+            margin-bottom: 15px;
+            color: #633c2b;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            color: #6d5a4d;
+        }
+
+        /* OUR VALUES */
+        .values {
+            background-color: #e9dfd1;
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .values h2 {
+            font-size: 34px;
+            color: #633c2b;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #776354;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #fffaf2;
+            padding: 30px 22px;
+            width: 280px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card .symbol {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .card h3 {
+            color: #633c2b;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #776354;
+        }
+
+        /* OUR PASSION */
+        .passion {
+            max-width: 1100px;
+            margin: 70px auto;
+            padding: 0 25px;
+            display: flex;
+            align-items: center;
+            gap: 45px;
+        }
+
+        .passion-text {
+            flex: 1;
+        }
+
+        .passion-text h2 {
+            font-size: 32px;
+            color: #633c2b;
+            margin-bottom: 15px;
+        }
+
+        .passion-text p {
+            color: #6d5a4d;
+        }
+
+        .passion img {
+            width: 45%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #493025;
+            color: #fff5e9;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer p {
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                margin: 5px 8px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .about,
+            .passion {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about img,
+            .passion img {
+                width: 100%;
+            }
+
+            .about-text h2,
+            .passion-text h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <div class="logo">BAKERY.</div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="menu.html">MENU</a>
+            <a href="about.html" class="active">ABOUT US</a>
+            <a href="order.html">ORDER</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div>
+            <h1>About Our Bakery</h1>
+            <p>Freshly baked with love, made to bring happiness.</p>
+        </div>
+    </section>
+
+
+    <!-- ABOUT OUR BAKERY -->
+    <section class="about">
+
+        <img src="https://tse2.mm.bing.net/th/id/OIP.5Rnd1XY8TkgJEQjcX2fpPgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+             alt="Freshly baked bread and pastries">
+
+        <div class="about-text">
+            <h2>Our Story</h2>
+
+            <p>
+                Welcome to Golden Crust Bakery, where every bite
+                is made with love and care. We believe that good
+                food brings people together and creates beautiful
+                memories.
+            </p>
+
+            <p>
+                Our bakery is dedicated to preparing fresh,
+                delicious and high-quality baked goods using
+                carefully selected ingredients. From soft breads
+                to sweet pastries, we put passion into everything
+                we create.
+            </p>
+
+            <p>
+                Our goal is simple: to make every day a little
+                sweeter with freshly baked goodness.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="values">
+
+        <h2>Why Choose Us?</h2>
+
+        <p class="subtitle">
+            A little love and care in everything we bake.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="symbol">🥐</div>
+
+                <h3>Freshly Baked</h3>
+
+                <p>
+                    Our baked goods are prepared with care
+                    to give you freshness and delicious taste
+                    in every bite.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="symbol">🌾</div>
+
+                <h3>Quality Ingredients</h3>
+
+                <p>
+                    We value quality and carefully choose
+                    ingredients to make our products special.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="symbol">❤️</div>
+
+                <h3>Made with Love</h3>
+
+                <p>
+                    Every bread, pastry and cake is made
+                    with passion, creativity and dedication.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OUR PASSION -->
+    <section class="passion">
+
+        <div class="passion-text">
+
+            <h2>Baked with Passion</h2>
+
+            <p>
+                Baking is more than just making food.
+                It is about creativity, happiness and sharing
+                special moments with others.
+            </p>
+
+            <p>
+                Whether you are celebrating an occasion or
+                simply enjoying your morning coffee, we are
+                happy to be part of your day.
+            </p>
+
+        </div>
+
+        <img src="https://tse2.mm.bing.net/th/id/OIP.OrV_TBgfPy6SXMQpkTgarQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+             alt="Artisan bakery pastries">
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Golden Crust Bakery</h3>
+
+        <p>
+            Freshly baked with love, just for you.
+        </p>
+
+        <p>
+            &copy; 2026 Golden Crust Bakery. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
