@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery | Contact</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    
+    <header class="top-bar">
+        <div class="nav-box">
+
+            <a href="home.html" class="bakery-name">BAKERY</a>
+
+            <ul class="page-links">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="order.html">ORDER</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+            </ul>
+
+        </div>
+    </header>
+
+    
+    <section class="hero">
+        <h1>Contact & Location</h1>
+        <p>We would love to hear from you! Visit us or send us a message.</p>
+    </section>
+
+    <main class="container">
+
+    
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+            <p>Contact us for questions, orders and more information.</p>
+        </div>
+
+        <section class="contact">
+
+            
+            <div class="box">
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name"
+                        placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                        placeholder="Enter your email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject"
+                        placeholder="Enter subject">
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                    <button type="submit">SEND MESSAGE</button>
+
+                    <p id="response"></p>
+
+                </form>
+            </div>
+
+            
+            <div class="box">
+
+                <h2>Visit Our Bakery</h2>
+
+                <div class="info">
+                    <h3>Our Address</h3>
+                    <p>Hargeisa, Somaliland</p>
+                </div>
+
+                <div class="info">
+                    <h3>Phone Number</h3>
+                    <p>+252 000000000</p>
+                </div>
+
+                <div class="info">
+                    <h3>Email Address</h3>
+                    <p>bakery@gmail.com</p>
+                </div>
+
+                <div class="info">
+                    <h3>Opening Hours</h3>
+                    <p>Saturday - Thursday: 7 AM - 9 PM</p>
+                    <p>Friday: 2 PM - 9 PM</p>
+                </div>
+
+                
+                <div class="social">
+                    <h3>Follow Us</h3>
+
+                    <a href="https://facebook.com">Facebook</a>
+                    <a href="https://instagram.com">Instagram</a>
+                    <a href="https://tiktok.com">TikTok</a>
+                    <a href="https://whatsapp.com">WhatsApp</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    
+        <section class="hours">
+
+            <h2>Our Opening Hours</h2>
+
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>Working Hours</th>
+                </tr>
+
+                <tr>
+                    <td>Saturday</td>
+                    <td>7:00 AM - 9:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Sunday</td>
+                    <td>7:00 AM - 9:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>7:00 AM - 9:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>7:00 AM - 9:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>7:00 AM - 9:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>7:00 AM - 9:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>2:00 PM - 9:00 PM</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        
+        <section class="location">
+
+            <h2>Find Our Location</h2>
+
+            <iframe
+                src="https://www.google.com/maps?q=Hargeisa%20Somaliland&output=embed"
+                loading="lazy"
+                title="Bakery Location Map">
+            </iframe>
+
+            <div class="address">
+                <h3>Our Bakery Address</h3>
+                <p>Hargeisa, Somaliland</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    
+    <footer class="bottom-footer">
+
+        <h3>Bakery</h3>
+
+        <p>Freshly baked with love, just for you.</p>
+
+        <p>
+            © <span id="year"></span> Bakery | Open Daily 7:00 AM – 8:00 PM
+        </p>
+
+    </footer>
+
+    
+    <script>
+
+        
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        
+        document.getElementById("contactForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                if (!this.checkValidity()) {
+                    this.reportValidity();
+                    return;
+                }
+
+                document.getElementById("response").innerText =
+                    "Thank you! Your message has been submitted.";
+
+                this.reset();
+
+            });
+
+    </script>
+
+</body>
+
+</html>

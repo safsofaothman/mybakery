@@ -1,0 +1,265 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lora', serif;
+  background-color: #EFDECD;
+  color: #963e1b;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* NAVIGATION */
+.top-bar {
+  background-color: #2E1A12;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-box {
+  width: 88%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bakery-name {
+  font-family: 'Script MT Bold', cursive;
+  font-size: 28px;
+  font-weight: bold;
+  color: #EFDECD;
+}
+
+.page-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.page-links a {
+  font-size: 16px;
+  font-weight: 600;
+  color: #EFDECD;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.page-links a:hover,
+        .page-links .active {
+            color: #b66d48;
+        }
+
+
+.home-banner {
+  background-color: #EFDECD;
+  padding: 75px 0;
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+}
+
+.banner-box {
+  width: 88%;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.welcome-text {
+  text-align: left;
+}
+
+.small-tag {
+  color: #b66d48;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.welcome-text h1 {
+  color: #2E1A12;
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.welcome-text p {
+  color: #756457;
+  margin-bottom: 20px;
+  max-width: 480px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.welcome-image img {
+  height: 430px;
+  border-radius: 180px 180px 20px 20px;
+  box-shadow: 0 8px 25px rgba(80, 48, 25, 0.10);
+}
+
+
+.favorites-section {
+  width: 88%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 85px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  color: #2E1A12;
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: #807064;
+  font-size: 15px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.food-card {
+  background-color: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(80, 48, 25, 0.08);
+  transition: 0.3s;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+}
+
+.food-card img {
+  height: 240px;
+}
+
+.food-details {
+  padding: 22px;
+  text-align: left;
+}
+
+.food-details h3 {
+  color: #2E1A12;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.food-details p {
+  color: #817064;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.food-price {
+  color: #a85f3d !important;
+  font-weight: bold;
+  font-size: 16px !important;
+  margin-top: 12px;
+}
+
+
+.bottom-footer {
+  background-color: #2E1A12;
+  color: #ffffff;
+  text-align: center;
+  padding: 35px 15px;
+  margin-top: 20px;
+}
+
+.bottom-footer h3 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.bottom-footer p {
+  color: #e4cfc0;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+
+@media (max-width: 768px) {
+
+  .nav-box {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .page-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .page-links a {
+    font-size: 13px;
+  }
+
+  .banner-box {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 35px;
+  }
+
+  .welcome-text {
+    text-align: center;
+  }
+
+  .welcome-text h1 {
+    font-size: 36px;
+  }
+
+  .welcome-text p {
+    margin: auto;
+  }
+
+  .welcome-image img {
+    height: 330px;
+    border-radius: 120px 120px 15px 15px;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+}

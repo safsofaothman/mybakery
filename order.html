@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery | Order</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <div class="nav-box">
+
+            <a href="home.html" class="bakery-name">BAKERY</a>
+
+            <nav>
+                <ul class="page-links">
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="order.html" class="active">ORDER</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <section class="page-banner">
+        <div class="banner-content">
+            <span class="small-title">MADE FRESH FOR YOU</span>
+            <h1>Place Your Order</h1>
+            <p>Choose your favourite treats and let us prepare something special.</p>
+        </div>
+    </section>
+
+
+    <main class="order-section">
+
+        <div class="order-heading">
+            <h2>Choose Your Treats</h2>
+            <p>Select a category and add your favourite items to your order.</p>
+        </div>
+
+
+        <div class="order-layout">
+
+            
+            <section class="products-area">
+    
+                <div class="categories">
+                    <button class="active" data-category="favorites">Favorites</button>
+                    <button data-category="breads">Breads</button>
+                    <button data-category="cakes">Cakes</button>
+                    <button data-category="pastries">Pastries</button>
+                </div>
+
+
+                
+                <div class="product-grid">
+
+
+                    <article class="product-card" data-category="favorites">
+                        <img src="images/pain au chocolat.webp" alt="Pain au chocolat">
+
+                        <div class="product-details">
+                            <h3>Pain au Chocolat</h3>
+                            <p>Golden crust with chocolatey inside richness.</p>
+                            <strong class="price">$1.50</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Pain au Chocolat" data-price="1.50">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="favorites">
+                        <img src="images/donuts.webp" alt="Donuts">
+
+                        <div class="product-details">
+                            <h3>Donuts Set</h3>
+                            <p>Various rich flavors that are creamy and eye catching.</p>
+                            <strong class="price">$5.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Donuts Set" data-price="5.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="favorites">
+                        <img src="images/brownies.png" alt="Brownies">
+
+                        <div class="product-details">
+                            <h3>Brownies with a Twist</h3>
+                            <p>Chocolatey dream with different toppings and creams for your sweet tooth.</p>
+                            <strong class="price">$2.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Brownies with a Twist" data-price="2.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="breads">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700" alt="Butter Croissant">
+
+                        <div class="product-details">
+                            <h3>Butter Croissant</h3>
+                            <p>Fresh and crispy French pastry.</p>
+                            <strong class="price">$3.50</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Butter Croissant" data-price="3.50">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="breads">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900" alt="Fresh Bread">
+
+                        <div class="product-details">
+                            <h3>Fresh Bread</h3>
+                            <p>Freshly baked bread.</p>
+                            <strong class="price">$3.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Fresh Bread" data-price="3.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="breads">
+                        <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=900" alt="Braided Bread">
+
+                        <div class="product-details">
+                            <h3>Braided Bread</h3>
+                            <p>Fresh and soft braided bread.</p>
+                            <strong class="price">$4.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Braided Bread" data-price="4.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="breads">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700" alt="Sweet Rolls">
+
+                        <div class="product-details">
+                            <h3>Sweet Rolls</h3>
+                            <p>Soft rolls with a sweet filling.</p>
+                            <strong class="price">$4.50</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Sweet Rolls" data-price="4.50">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="cakes">
+                        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/97c122215018921.6762dd590e42b.jpg" alt="Chocolate Cake">
+
+                        <div class="product-details">
+                            <h3>Chocolate Cake</h3>
+                            <p>A rich and delicious chocolate treat.</p>
+                            <strong class="price">$10.50</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Chocolate Cake" data-price="10.50">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="cakes">
+                        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=700" alt="Vanilla Cupcakes">
+
+                        <div class="product-details">
+                            <h3>Vanilla Cupcakes</h3>
+                            <p>Delicious vanilla mini cakes.</p>
+                            <strong class="price">$5.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Vanilla Cupcakes" data-price="5.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="cakes">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900" alt="Sweet Cake">
+
+                        <div class="product-details">
+                            <h3>Sweet Cake</h3>
+                            <p>A soft and sweet cake for every occasion.</p>
+                            <strong class="price">$4.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Sweet Cake" data-price="4.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="cakes">
+                        <img src="https://www.theguru.co.kr/data/photos/20230417/art_16825645855676_120503.jpg" alt="Strawberry Vanilla Cake">
+
+                        <div class="product-details">
+                            <h3>Strawberry Vanilla Cake</h3>
+                            <p>Soft cake layered with fresh strawberries and cream.</p>
+                            <strong class="price">$4.50</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Strawberry Vanilla Cake" data-price="4.50">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="cakes">
+                        <img src="https://images.unsplash.com/photo-1769434128978-5bdcb5c7ee2a?auto=format&fit=crop&w=900&q=80" alt="Chocolate Berry Cake">
+
+                        <div class="product-details">
+                            <h3>Chocolate Berry Cake</h3>
+                            <p>A special treat made with love.</p>
+                            <strong class="price">$6.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Chocolate Berry Cake" data-price="6.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="pastries">
+                        <img src="https://frenchpastryandcafe.com/assets/blog-pastries-BNEoiXhP.jpg" alt="Chocolate Éclair">
+
+                        <div class="product-details">
+                            <h3>Chocolate Éclair</h3>
+                            <p>Delicious pastry filled with smooth cream and topped with chocolate.</p>
+                            <strong class="price">$4.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Chocolate Éclair" data-price="4.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="pastries">
+                        <img src="https://images.squarespace-cdn.com/content/v1/65dc7db869d42855559d2966/df7c5007-5464-481b-a780-de0ede58137b/7K0A9373.jpg" alt="Fruit Danish">
+
+                        <div class="product-details">
+                            <h3>Fruit Danish</h3>
+                            <p>Fresh and sweet Danish pastry topped with delicious fruits.</p>
+                            <strong class="price">$5.00</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Fruit Danish" data-price="5.00">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="pastries">
+                        <img src="https://images.squarespace-cdn.com/content/v1/5992e51a6a49634687ed5b48/1625181415107-B81INBQNGDBI8ZNOHLK8/french-pastry-cookbook-dessert-recipes-baking-molly-wilkinson-photo-credit-joann-pai.jpg?format=1500w" alt="Cream Puff">
+
+                        <div class="product-details">
+                            <h3>Cream Puff</h3>
+                            <p>Light and fluffy pastry filled with sweet whipped cream.</p>
+                            <strong class="price">$3.50</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Cream Puff" data-price="3.50">
+                        </div>
+                    </article>
+
+
+                    <article class="product-card" data-category="pastries">
+                        <img src="https://cdn.mos.cms.futurecdn.net/kCSrGWof3hREuwESwVw2Na.png" alt="Chocolate Tart">
+
+                        <div class="product-details">
+                            <h3>Chocolate Tart</h3>
+                            <p>Crunchy pastry crust filled with rich chocolate cream.</p>
+                            <strong class="price">$5.50</strong>
+
+                            <label>Quantity</label>
+                            <input type="number" class="quantity" min="0" value="0"
+                                data-name="Chocolate Tart" data-price="5.50">
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <aside class="summary-card">
+
+                <h2>Your Order</h2>
+
+                <div id="order-items">
+                    <p class="empty-message">Your order is currently empty.</p>
+                </div>
+
+                <div class="summary-line">
+                    <span>Total Items</span>
+                    <strong id="item-count">0</strong>
+                </div>
+
+                <div class="summary-line total-line">
+                    <span>Subtotal</span>
+                    <strong id="subtotal">$0.00</strong>
+                </div>
+
+                <p class="summary-note">
+                    Delivery charges, if applicable, are not included.
+                </p>
+
+            </aside>
+
+        </div>
+
+
+        
+        <section class="checkout-section">
+
+            <div class="order-heading">
+                <h2>Complete Your Order</h2>
+                <p>Enter your details and preferred collection method.</p>
+            </div>
+
+            <form id="order-form">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Your email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Your phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="delivery">Order Method</label>
+                        <select id="delivery" required>
+                            <option value="">Choose an option</option>
+                            <option value="Store Pickup">Store Pickup</option>
+                            <option value="Home Delivery">Home Delivery</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Preferred Time</label>
+                        <input type="time" id="time" required>
+                    </div>
+
+                    <div class="form-group full-width" id="address-group">
+                        <label for="address">Delivery Address</label>
+                        <input type="text" id="address" placeholder="Enter your delivery address">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" rows="3" placeholder="Any special requests?"></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn">Prepare My Order</button>
+
+                <p id="confirmation"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer class="bottom-footer">
+        <h3>Bakery</h3>
+        <p>Freshly baked with love, just for you.</p>
+        <p>&copy; 2026 Bakery | Open Daily 7:00 AM – 8:00 PM</p>
+    </footer>
+
+    <script>
+
+        const filterButtons = document.querySelectorAll(".categories button");
+        const productCards = document.querySelectorAll(".product-card");
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const selectedCategory = button.dataset.category;
+
+                filterButtons.forEach(btn => btn.classList.remove("active"));
+
+                button.classList.add("active");
+
+                productCards.forEach(card => {
+
+                    if (card.dataset.category === selectedCategory) {
+                        card.style.display = "block";
+                    } else {
+                        card.style.display = "none";
+                    }
+
+                });
+
+            });
+
+        });
+
+
+
+        const quantityInputs = document.querySelectorAll(".quantity");
+        const orderItems = document.getElementById("order-items");
+        const itemCount = document.getElementById("item-count");
+        const subtotal = document.getElementById("subtotal");
+
+        function updateOrder() {
+
+            let totalItems = 0;
+            let totalPrice = 0;
+            let orderHTML = "";
+
+            quantityInputs.forEach(input => {
+
+                const quantity = Math.max(0, parseInt(input.value) || 0);
+                const price = parseFloat(input.dataset.price);
+                const name = input.dataset.name;
+
+                if (quantity > 0) {
+
+                    const itemTotal = quantity * price;
+
+                    totalItems += quantity;
+                    totalPrice += itemTotal;
+
+                    orderHTML += `
+                        <div class="order-item">
+                            <span>${name} × ${quantity}</span>
+                            <strong>$${itemTotal.toFixed(2)}</strong>
+                        </div>
+                    `;
+
+                }
+
+            });
+
+            if (totalItems === 0) {
+                orderItems.innerHTML = '<p class="empty-message">Your order is currently empty.</p>';
+            } else {
+                orderItems.innerHTML = orderHTML;
+            }
+
+            itemCount.textContent = totalItems;
+            subtotal.textContent = "$" + totalPrice.toFixed(2);
+
+        }
+
+
+        quantityInputs.forEach(input => {
+            input.addEventListener("input", updateOrder);
+        });
+
+
+
+        const deliverySelect = document.getElementById("delivery");
+        const addressGroup = document.getElementById("address-group");
+        const addressInput = document.getElementById("address");
+
+        function checkDelivery() {
+
+            if (deliverySelect.value === "Home Delivery") {
+                addressGroup.style.display = "flex";
+                addressInput.required = true;
+            } else {
+                addressGroup.style.display = "none";
+                addressInput.required = false;
+                addressInput.value = "";
+            }
+
+        }
+
+        deliverySelect.addEventListener("change", checkDelivery);
+
+        checkDelivery();
+
+
+        const dateInput = document.getElementById("date");
+
+        const today = new Date();
+
+        const localDate = new Date(
+            today.getTime() - today.getTimezoneOffset() * 60000
+        ).toISOString().split("T")[0];
+
+        dateInput.min = localDate;
+
+
+
+        const orderForm = document.getElementById("order-form");
+        const confirmation = document.getElementById("confirmation");
+
+        orderForm.addEventListener("submit", event => {
+
+            event.preventDefault();
+
+            if (itemCount.textContent === "0") {
+                confirmation.textContent = "Please select at least one product.";
+                confirmation.style.color = "#963e1b";
+                return;
+            }
+
+            confirmation.textContent = "Your order details have been prepared successfully!";
+            confirmation.style.color = "#386641";
+
+        });
+
+    </script>
+
+</body>
+</html>
